@@ -1,0 +1,6 @@
+[
+  { "id": 1, "name": "Frontlines Media", "location": "Hyderabad", "industry": "EdTech" },
+  { "id": 2, "name": "Infosys", "location": "Bangalore", "industry": "IT Services" },
+  { "id": 3, "name": "TCS", "location": "Mumbai", "industry": "IT Services" },
+  { "id": 4, "name": "Amazon", "location": "Hyderabad", "industry": "E-commerce" }
+]
